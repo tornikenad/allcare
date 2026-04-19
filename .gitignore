@@ -1,0 +1,12 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+node_modules/
+.DS_Store
+*.log
+
+# Large Zips
+*.zip
+temp_zip/
