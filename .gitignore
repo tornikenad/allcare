@@ -1,6 +1,6 @@
 # WordPress
-wp-config.php
-wp-content/uploads/
+# wp-config.php
+# wp-content/uploads/
 wp-content/cache/
 wp-content/upgrade/
 node_modules/
@@ -8,5 +8,5 @@ node_modules/
 *.log
 
 # Large Zips
-*.zip
-temp_zip/
+# *.zip
+# temp_zip/
